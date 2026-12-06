@@ -1,0 +1,6 @@
+{
+  "name": "দৈনিক ফুলবাড়ীয়া সংবাদ",
+  "description": "ফুলবাড়ীয়া, ময়মনসিংহ ও বাংলাদেশের সর্বশেষ নির্ভরযোগ্য বাংলা সংবাদ পোর্টাল, বিশ্লেষণ, চাকরি, নোটিশ এবং ফটো গ্যালারি।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
