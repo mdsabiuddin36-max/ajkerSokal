@@ -1,4 +1,4 @@
-app = "ajkersokal-news"
+app = "ajkersokal"
 primary_region = "sin"
 
 [build]
@@ -6,11 +6,11 @@ primary_region = "sin"
 
 [env]
   NODE_ENV = "production"
-  PORT = "3000"
+  PORT = "8080"
   DATABASE_PATH = "/data/fulbaria.db"
 
 [http_service]
-  internal_port = 3000
+  internal_port = 8080
   force_https = true
   auto_stop_machines = false
   auto_start_machines = true

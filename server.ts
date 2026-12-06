@@ -16,7 +16,7 @@ async function startServer() {
 
   const app = express();
   const httpServer = http.createServer(app);
-  const PORT = 3000;
+  const PORT = process.env.PORT || 8080;
 
   app.set('trust proxy', 1);
   app.use(express.json({ limit: '4mb' }));
